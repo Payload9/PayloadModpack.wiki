@@ -22,6 +22,7 @@ The following mods modify the user interface.
 | Highlighter | Adds an icon next to recently picked-up items in the inventory screen
 | Inventory Hud+ | Adds more details to the main HUD
 | Item Filters | Lets you filter items
+| Inventory Profiles Next | Allows players to easily sort their inventories
 | Just Enough Items | A better alternative to Minecraft's built-in recipe book
 | Just Enough Resouces | Adds organic resources to JEI
 | Pick Up Notifier | Shows recently collected items on the bottom of the screen
@@ -44,6 +45,9 @@ The following mods are made to add new blocks, items, or recipes to the game.
 | Pigsteel | Adds a Nether counterpart to iron
 | This Rocks! | Adds rocks, stones, and sticks to the ground
 | Void Totem | Adds a totem to prevent you from dying while in the Void
+| Grappling Hook | Adds grappling hooks and various grappling hook items
+| Frying Pans | Adds frying pans as a weapon, by yours truly
+| Copper Tools Mod | Adds copper tools, weapons, and armor
 
 ## Mobs
 The following mods are made to add new mobs and/or modify existing mobs.
